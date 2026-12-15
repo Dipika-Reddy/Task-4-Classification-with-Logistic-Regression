@@ -1,0 +1,5 @@
+Sample Index,Actual Diagnosis,Malignant Probability,Default Prediction,Tuned Prediction,Actual Diagnosis Label,Default Prediction Label,Tuned Prediction Label,Default Correct,Tuned Correct
+99,1,0.5761873218454349,1,0,Malignant,Malignant,Benign,True,False
+73,1,0.061429432895659476,0,0,Malignant,Benign,Benign,False,False
+190,1,0.31453248289469804,0,0,Malignant,Benign,Benign,False,False
+205,1,0.49160989311883657,0,0,Malignant,Benign,Benign,False,False
